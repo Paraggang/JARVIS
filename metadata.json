@@ -1,0 +1,7 @@
+{
+  "name": "Astral J.A.R.V.I.S.",
+  "description": "A 3D interactive voice assistant powered by Google Gemini, featuring a particle system that morphs into text responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
